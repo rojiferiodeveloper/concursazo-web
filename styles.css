@@ -224,6 +224,17 @@ a.store:hover { transform: translateY(-2px); }
 .feature-grid li { border: 2px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; gap: 8px; align-content: start; }
 .feature-grid h3 { font-size: 22px; }
 
+/* Novedades: una tarjeta por versión, con un punto del color de cada prueba */
+.news-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
+.news-card { background: var(--white); border: 2px solid var(--ink); border-radius: var(--radius); padding: 24px; display: grid; gap: 12px; }
+.news-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-family: 'DM Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-soft); }
+.news-version { background: var(--sun); color: var(--ink); border: 2px solid var(--ink); border-radius: 999px; padding: 2px 12px; }
+.news-card h3 { font-size: 24px; }
+.news-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; color: var(--ink-soft); }
+.news-list li { position: relative; padding-left: 24px; }
+.news-list li::before { content: ''; position: absolute; left: 0; top: 0.5em; width: 12px; height: 12px; border-radius: 50%; background: var(--c, var(--quiz)); border: 2px solid var(--ink); }
+.news-list strong { color: var(--ink); }
+
 /* Preguntas frecuentes: todas visibles, en dos columnas en pantallas anchas */
 .faq-inner { display: grid; gap: 32px; }
 .faq-head h2 { text-align: left; margin-bottom: 16px; }
